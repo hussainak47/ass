@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Astrologer Lakshmipati</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      /* Background image from the selection above */
+      background: url('https://cdn.pixabay.com/photo/2019/04/04/13/01/god-4109156_1280.jpg') no-repeat center center fixed;
+      /* If the above doesn’t work, you can try one of the images from above manually uploading it to your host and using that URL */
+      background-size: cover;
+      color: #fff;
+    }
+
+    /* Overlay so text is readable over the image */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #000;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 0;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 20px 0;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+      font-size: 1.2rem;
+    }
+
+    button {
+      background-color: #5cb85c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #4cae4c;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 15px;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Lakshmipati Astrology</h1>
+    <p>Discover your future with the guidance of expert astrologer Lakshmipati</p>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>About Lakshmipati</h2>
+      <p>Astrologer Lakshmipati has over 20 years of experience in guiding individuals through the wisdom of Vedic astrology. He has helped many people gain clarity and direction in life.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Understanding Advaitism</h2>
+      <p>Advaita Vedanta is a non-dualistic school of Hindu philosophy. It teaches that the soul (Atman) and the ultimate reality (Brahman) are one. Through Advaitic insight, astrologers like Lakshmipati interpret life’s challenges as part of a divine cosmic order.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Brihat Parashara Hora Shastra</h2>
+      <p>This is the foundational scripture of Vedic astrology. Authored by Sage Parashara, it details the planetary systems, zodiac signs, houses, and predictive techniques used by serious practitioners of Jyotish (astrology).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Horoscope Reading</li>
+        <li>Birth Chart Analysis</li>
+        <li>Numerology Consultation</li>
+        <li>Vastu Shastra Consultations</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Contact Lakshmipati</h2>
+      <p>Phone: <a href="tel:+6363331393">6363331393</a></p>
+      <button id="call-btn">Call Now</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Lakshmipati Astrology. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("call-btn").addEventListener("click", function () {
+      window.location.href = "tel:+6363331393";
+    });
+  </script>
+
+</body>
+</html>
